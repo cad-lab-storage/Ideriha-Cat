@@ -10,7 +10,6 @@
 2. 雙擊根目錄的 `build.cmd`，編譯完成後開啟 `bin` 資料夾。
 3. 雙擊 `IderihaCat.exe`。貓咪會出現在螢幕中央，並浮在其他視窗上方。
 
-八個 GIF 都會嵌入執行檔。建置後只要帶走 `IderihaCat.exe`，就能在具備 .NET Framework 4.8 的 Windows 電腦上獨立執行。程式可離線使用，無須安裝 Codex。
 
 ## 和貓咪互動
 
